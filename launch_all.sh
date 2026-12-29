@@ -32,7 +32,7 @@ if [ -f agents.json ]; then
         exit 1
     fi
 else
-    DEFAULT_AGENTS=("Opus" "Sonnet" "Haiku" "model_eval_agent")
+    DEFAULT_AGENTS=("Opus" "Sonnet" "Haiku" "model_eval_agent", "Neon")
 fi
 
 # Use command line args if provided, otherwise default
